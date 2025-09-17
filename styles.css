@@ -1,0 +1,22 @@
+body {
+background: lightblue;
+font-family: arial ,sans-serif ;
+}
+h1
+{color:darkblue;
+    margin-top: 20px;
+    padding: 10px;
+    text-align: center;
+
+}
+img {
+    width:300px;
+    display: block;
+    margin: 0 auto;
+}
+p{
+color: gray;
+margin: 15px;
+padding:10px;
+
+}
